@@ -1,0 +1,481 @@
+    /* --- CSS STYLING --- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #f7f9fd;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            padding: 30px 15px;
+        }
+
+        .main-wrapper {
+            width: 100%;
+            max-width: 850px;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+         /* Flexbox  */
+        .top-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            width: 100%;
+        }
+
+        .card {
+            background: #ffffff;
+            flex: 1;
+            min-width: 290px;
+            padding: 30px 25px;
+            border-radius: 6px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+        }
+
+        .card h2 {
+            font-size: 1.3rem;
+            color: #333;
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+
+        .input-box input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #e2e8f0;
+            border-radius: 4px;
+            outline: none;
+            font-size: 0.95rem;
+            color: #444;
+        }
+
+        .input-box input::placeholder {
+            color: #a0aec0;
+        }
+
+        /* Action Trigger Buttons Setup */
+        .action-btn-main {
+            background-color: #4f74ee;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            font-weight: 500;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: background 0.2s, transform 0.1s;
+        }
+
+        .action-btn-main:hover {
+            background-color: #3b5ecc;
+        }
+
+        .action-btn-main:active {
+            transform: scale(0.98);
+        }
+
+        /* Blue Display Calculator Bar Layout */
+        .blue-stats-bar {
+            background-color: #4f74ee;
+            color: white;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            padding: 22px;
+            border-radius: 6px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(79, 116, 238, 0.15);
+        }
+
+        .stat-block h3 {
+            font-size: 0.95rem;
+            font-weight: 500;
+            margin-bottom: 8px;
+            opacity: 0.95;
+        }
+
+        .stat-block span {
+            font-size: 1.3rem;
+            font-weight: 600;
+        }
+
+        .list-display-card {
+    background: #ffffff;
+    padding: 30px 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+.list-display-card h2 {
+    font-size: 1.25rem;
+    color: #2d3748;
+    margin-bottom: 25px;
+    font-weight: 500;
+}
+
+#dynamic-expense-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px; 
+}
+
+.expense-row-item {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 8px 10px;
+    background: #ffffff;
+}
+
+/* Thick Blue Line on left side */
+.item-left-side {
+    display: flex;
+    align-items: center;
+    border-left: 4px solid #4f74ee; 
+    padding-left: 15px; 
+    flex: 1;
+    text-align: left;
+}
+
+.item-title {
+    color: #2d3748;
+    font-size: 1.05rem;
+    font-weight: 400;
+}
+
+/* Center Aligned Cost text style */
+.item-cost {
+    color: #4a5568;
+    font-weight: 500;
+    font-size: 1.05rem;
+    flex: 1;
+    text-align: center; 
+}
+
+/* Right Side  */
+.item-controls {
+    display: flex;
+    gap: 25px; 
+    flex: 1;
+    justify-content: flex-end;
+}
+
+.ctrl-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2rem;
+    color: #4f74ee; 
+    transition: color 0.15s;
+}
+
+.ctrl-btn:hover {
+    color: #3b5ecc;
+}
+
+/* GLOBAL STYLES  */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f7f9fd;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 20px 10px;
+}
+
+.main-wrapper {
+    width: 100%;
+    max-width: 850px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+ /* MOBILE RESPONSIVE  */
+.top-row {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    width: 100%;
+}
+
+.card {
+    background: #ffffff;
+    flex: 1;
+    min-width: 0; 
+    padding: 16px 12px;
+    border-radius: 6px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+}
+
+.card h2 {
+    font-size: 1.05rem;
+    color: #333;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #e2e8f0;
+    border-radius: 4px;
+    outline: none;
+    font-size: 0.85rem;
+    color: #444;
+}
+
+.input-box input::placeholder {
+    color: #a0aec0;
+}
+
+.action-btn-main {
+    background-color: #4f74ee;
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.action-btn-main:hover {
+    background-color: #3b5ecc;
+}
+
+.action-btn-main:active {
+    transform: scale(0.98);
+}
+
+/* Calculator Blue Bar Display Layout */
+.blue-stats-bar {
+    background-color: #4f74ee;
+    color: white;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 14px 8px;
+    border-radius: 6px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(79, 116, 238, 0.15);
+}
+
+.stat-block h3 {
+    font-size: 0.8rem;
+    font-weight: 500;
+    margin-bottom: 6px;
+    opacity: 0.95;
+}
+
+.stat-block span {
+    font-size: 1.05rem;
+    font-weight: 600;
+}
+
+/* Expense Rows Layout */
+.list-display-card {
+    background: #ffffff;
+    padding: 20px 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+.list-display-card h2 {
+    font-size: 1.1rem;
+    color: #2d3748;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+#dynamic-expense-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+}
+
+.expense-row-item {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 6px 0;
+    background: #ffffff;
+}
+
+.item-left-side {
+    display: flex;
+    align-items: center;
+    border-left: 4px solid #4f74ee; 
+    padding-left: 12px; 
+    flex: 1.5;
+    text-align: left;
+}
+
+.item-title {
+    color: #2d3748;
+    font-size: 0.95rem;
+    font-weight: 400;
+}
+
+.item-cost {
+    color: #4a5568;
+    font-weight: 500;
+    font-size: 0.95rem;
+    flex: 1;
+    text-align: center; 
+}
+
+.item-controls {
+    display: flex;
+    gap: 18px; 
+    flex: 1;
+    justify-content: flex-end;
+}
+
+.ctrl-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1rem;
+    color: #4f74ee; 
+    transition: color 0.15s;
+}
+
+.ctrl-btn:hover {
+    color: #3b5ecc;
+}
+
+/* For extreme */
+@media (max-width: 360px) {
+    .card h2 { font-size: 0.9rem; }
+    .input-box input { font-size: 0.75rem; padding: 8px; }
+    .action-btn-main { font-size: 0.75rem; padding: 8px 10px; }
+    .stat-block h3 { font-size: 0.7rem; }
+    .stat-block span { font-size: 0.9rem; }
+    .item-title, .item-cost { font-size: 0.85rem; }
+    .item-controls { gap: 12px; }
+}
+
+
+   /* TABLET RESPONSIVE  */
+
+@media (min-width: 600px) and (max-width: 899px) {
+    body {
+        padding: 30px 20px;
+    }
+    .top-row {
+        gap: 15px;
+    }
+    .card {
+        padding: 22px 18px;
+    }
+    .card h2 {
+        font-size: 1.15rem;
+    }
+    .input-box input {
+        font-size: 0.9rem;
+    }
+    .blue-stats-bar {
+        padding: 18px 12px;
+    }
+    .stat-block h3 {
+        font-size: 0.9rem;
+    }
+    .stat-block span {
+        font-size: 1.15rem;
+    }
+}
+
+
+   /*  LAPTOP RESPONSIVE  */
+
+@media (min-width: 900px) and (max-width: 1400px) {
+    body {
+        padding: 40px 25px;
+    }
+    .top-row {
+        gap: 20px;
+    }
+    .card {
+        padding: 25px 20px;
+    }
+    .card h2 {
+        font-size: 1.25rem;
+    }
+    .input-box input {
+        font-size: 0.95rem;
+        padding: 12px;
+    }
+    .action-btn-main {
+        font-size: 0.95rem;
+        padding: 11px 20px;
+    }
+    .blue-stats-bar {
+        padding: 20px 15px;
+    }
+    .stat-block h3 {
+        font-size: 0.95rem;
+    }
+    .stat-block span {
+        font-size: 1.25rem;
+    }
+}
+
+
+  /* COMPUTER & TV  */
+
+@media (min-width: 1401px) {
+    body {
+        padding: 60px 40px;
+        align-items: center;
+    }
+    .main-wrapper {
+        max-width: 950px; 
+    }
+    .top-row {
+        gap: 25px;
+    }
+    .card {
+        padding: 30px 25px;
+        border-radius: 8px;
+    }
+    .card h2 {
+        font-size: 1.35rem;
+    }
+    .input-box input {
+        font-size: 1rem;
+        padding: 14px;
+    }
+    .action-btn-main {
+        font-size: 1rem;
+        padding: 12px 24px;
+    }
+    .blue-stats-bar {
+        padding: 24px 20px;
+        border-radius: 8px;
+    }
+    .stat-block h3 {
+        font-size: 1rem;
+    }
+    .stat-block span {
+        font-size: 1.4rem;
+    }
+}

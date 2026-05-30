@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budget Tracker App</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+     <link rel="stylesheet" href="style.css">
+     <script src="app.js" defer></script>
+   
+</head>
+<body>
+
+    <div class="main-wrapper">
+        <div class="top-row">
+            <div class="card">
+                <h2>Budget</h2>
+                <div class="input-box">
+                    <input type="number" id="budget-input" placeholder="Enter Total Amount">
+                </div>
+                <button class="action-btn-main" id="set-budget-btn">Set Budget</button>
+            </div>
+
+            <div class="card">
+                <h2>Expenses</h2>
+                <div class="input-box">
+                    <input type="text" id="expense-title" placeholder="Enter Title of Product">
+                </div>
+                <div class="input-box" style="margin-top: 12px;">
+                    <input type="number" id="expense-cost" placeholder="Enter Cost of Product">
+                </div>
+                <button class="action-btn-main" id="check-amount-btn">Check Amount</button>
+            </div>
+        </div>
+
+        <div class="blue-stats-bar">
+            <div class="stat-block">
+                <h3>Total Budget</h3>
+                <span id="total-budget-val">0</span>
+            </div>
+            <div class="stat-block">
+                <h3>Expenses</h3>
+                <span id="total-expenses-val">0</span>
+            </div>
+            <div class="stat-block">
+                <h3>Balance</h3>
+                <span id="balance-val">0</span>
+            </div>
+        </div>
+
+    <div class="list-display-card">
+    <h2>Expense List</h2>
+    <ul id="dynamic-expense-list">
+        
+        <li class="expense-row-item" id="row-net-recharge">
+            <div class="item-left-side">
+                <span class="item-title">net recharge</span>
+            </div>
+            <span class="item-cost">0</span> <div class="item-controls">
+                <button class="ctrl-btn edit-trigger"><i class="fa-regular fa-pen-to-square"></i></button>
+                <button class="ctrl-btn delete-trigger"><i class="fa-regular fa-trash-can"></i></button>
+            </div>
+        </li>
+        
+        <li class="expense-row-item" id="row-samosa">
+            <div class="item-left-side">
+                <span class="item-title">Samosa</span>
+            </div>
+            <span class="item-cost">0</span> <div class="item-controls">
+                <button class="ctrl-btn edit-trigger"><i class="fa-regular fa-pen-to-square"></i></button>
+                <button class="ctrl-btn delete-trigger"><i class="fa-regular fa-trash-can"></i></button>
+            </div>
+        </li>
+
+    </ul>
+</div>
+        
+
+</body>
+</html>
